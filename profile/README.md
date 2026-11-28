@@ -21,15 +21,15 @@ Most of our apps live in private repositories. Questions, feedback and beta acce
       <img src="https://raw.githubusercontent.com/PyFlat/.github/main/assets/ranked-tracker.svg" width="48" alt="" />
       <p><b><a href="https://fnrt.pyflat.com">Fortnite Ranked Tracker</a></b><br />
       Live ranked progress of Epic accounts, tournaments with leaderboards and qualification paths, and a loot pool read
-      straight from the game files.</p>
-      <p><sub><a href="https://fnrt.pyflat.com">Web</a> · Android</sub></p>
+      straight from the game files.<br />
+      <a href="https://fnrt.pyflat.com">Open in the browser</a> · Android</p>
     </td>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/PyFlat/.github/main/assets/mealplanner.png" width="48" alt="" />
       <p><b><a href="https://mealplanner.pyflat.de">Mealplanner</a></b><br />
       Meal planning for families: suggest and vote on meals, track the pantry with barcode scanning and share shopping
-      lists.</p>
-      <p><sub><a href="https://mealplanner.pyflat.de">Web</a> · iOS via TestFlight · Android in closed testing, ask on Discord</sub></p>
+      lists.<br />
+      <a href="https://mealplanner.pyflat.de">Open in the browser</a> · iOS and Android in testing</p>
     </td>
   </tr>
 </table>
@@ -43,28 +43,28 @@ Plugins for [Macro Deck 3](https://macro-deck.app), the open-source macro pad fo
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/PyFlat/.github/main/assets/device-battery-info.svg" width="48" alt="" />
       <p><b><a href="https://github.com/PyFlat/Device-Battery-Info">Device Battery Info</a></b><br />
-      Battery levels of your computer, Android phone, Bluetooth devices and gaming peripherals, right on your deck.</p>
-      <p><sub><a href="https://macro-deck.app/store/com.pyflat.device-battery-info">Macro Deck Store</a></sub></p>
+      Battery levels of your computer, Android phone, Bluetooth devices and gaming peripherals, right on your deck.<br />
+      <a href="https://macro-deck.app/store/com.pyflat.device-battery-info">Macro Deck Store</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/PyFlat/.github/main/assets/system-media.svg" width="48" alt="" />
       <p><b><a href="https://github.com/PyFlat/System-Media">System Media</a></b><br />
-      Connects the Music Player widget to whatever is playing on your computer: Spotify, browsers, Apple Music and more.</p>
-      <p><sub><a href="https://macro-deck.app/store/com.pyflat.system-media">Macro Deck Store</a></sub></p>
+      Connects the Music Player widget to whatever is playing on your computer: Spotify, browsers, Apple Music and more.<br />
+      <a href="https://macro-deck.app/store/com.pyflat.system-media">Macro Deck Store</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/PyFlat/.github/main/assets/printer-control.svg" width="48" alt="" />
       <p><b><a href="https://github.com/PyFlat/Printer-Control">Printer Control</a></b><br />
-      Progress, temperatures, webcam and controls for your 3D printers, plus automations when a print starts or fails.</p>
-      <p><sub><a href="https://macro-deck.app/store/com.pyflat.printer-control">Macro Deck Store</a></sub></p>
+      Progress, temperatures, webcam and controls for your 3D printers, plus automations when a print starts or fails.<br />
+      <a href="https://macro-deck.app/store/com.pyflat.printer-control">Macro Deck Store</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/PyFlat/.github/main/assets/system-hotkeys.svg" width="48" alt="" />
       <p><b><a href="https://github.com/PyFlat/System-Hotkeys">System Hotkeys</a></b><br />
-      Global keyboard shortcuts as triggers for automations and widgets, even while another app has focus.</p>
-      <p><sub><a href="https://github.com/PyFlat/System-Hotkeys/releases">GitHub releases</a></sub></p>
+      Global keyboard shortcuts as triggers for automations and widgets, even while another app has focus.<br />
+      <a href="https://macro-deck.app/store/com.pyflat.system-hotkeys">Macro Deck Store</a></p>
     </td>
   </tr>
 </table>
